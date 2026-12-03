@@ -1,3 +1,5 @@
+<a href="https://arquivo.pt/?l=en"><img src="docs/images/arquivo-logo.svg" alt="Arquivo.pt" height="40"></a>
+
 # Arquivo.pt web archive: open source and API
 
 [Arquivo.pt](http://www.arquivo.pt) is a public web archive whose main goal is to preserve and provide access to web content that is no longer available online on their original websites. Arquivo.pt was formerly known as the Portuguese Web Archive (PWA), hence the name "pwa-technologies" for this repository.
@@ -12,22 +14,12 @@ We are a public service funded by public grants and all output is publicly avail
 
 - [Arquivo.pt web archive: open source and API](#arquivopt-web-archive-open-source-and-api)
   - [Table of Contents](#table-of-contents)
-  - [Collaborate](#collaborate)
   - [Learn more](#learn-more)
   - [Contributing](#contributing)
   - [About](#about)
   - [News](#news)
+  - [Collaborate](#collaborate)
   - [Help](#help)
-
-## Collaborate
-
-*   [Arquivo.pt Awards](https://arquivo.pt/awards)
-*   [Suggest a website](https://arquivo.pt/suggest)
-*   [Fix broken links](https://arquivo.pt/arquivo404en)
-*   [Memorial](https://arquivo.pt/memorialen)
-*   [Recommendations](https://arquivo.pt/recommendations)
-*   [Archive page now!](https://arquivo.pt/savepagenow)
-*   [Preserve citations](https://arquivo.pt/citationsaver?l=en)
 
 ## Learn more
 
@@ -46,28 +38,40 @@ We are a public service funded by public grants and all output is publicly avail
 
 ## About
 
-*   [What is Arquivo.pt?](https://sobre.arquivo.pt/en/help/general-informations/)
-*   [Publications](https://arquivo.pt/publications)
-*   [Exhibitions](https://arquivo.pt/exhibitions)
-*   [Press](https://arquivo.pt/press)
+*   [What is Arquivo.pt?](https://arquivo.pt/general-information)
 *   [API & Open-source](https://arquivo.pt/api)
-*   [Open datasets](https://arquivo.pt/dadosabertos)
-*   [Terms and Conditions](https://sobre.arquivo.pt/en/about/terms-and-conditions/)
+*   [MOOC](https://arquivo.pt/mooc)
+*   [Terms and conditions](https://arquivo.pt/terms-and-conditions)
+*   [Privacy policy](https://arquivo.pt/privacy-policy)
+*   [Cookies policy](https://arquivo.pt/cookies-policy)
+*   [Contact](https://arquivo.pt/contact)
 
 ## News
 
 *   [Subscribe mailing list](https://arquivo.pt/subscribe)
+*   [Channels](https://arquivo.pt/channels)
 *   [Latest news](https://arquivo.pt/news)
-*   [Facebook](https://www.facebook.com/PortugueseWebArchive/)
-*   [Videos](https://arquivo.pt/videos)
+*   [Publications](https://arquivo.pt/publications)
+*   [Exhibitions](https://arquivo.pt/exhibitions)
+*   [Press](https://arquivo.pt/press)
 *   [Dissemination material](https://arquivo.pt/disseminate)
+
+## Collaborate
+
+*   [Arquivo.pt awards](https://arquivo.pt/awards)
+*   [Suggest a website](https://arquivo.pt/suggest)
+*   [Fix broken links](https://arquivo.pt/arquivo404en)
+*   [Memorial](https://arquivo.pt/memorialen)
+*   [Archive page now](https://arquivo.pt/archivepagenow?l=en)
+*   [Preserve citations](https://arquivo.pt/citationsaver?l=en)
+*   [Open data sets](https://arquivo.pt/opendata)
 
 ## Help
 
-*   [Page search](https://sobre.arquivo.pt/en/help/search-2/)
-*   [Image search](https://sobre.arquivo.pt/en/help/help-about-image-search/)
-*   [Crawling](https://arquivo.pt/faq-crawling)
-*   [Access](https://sobre.arquivo.pt/en/help/access-to-archived-contents/)
+*   [Page search](https://arquivo.pt/page-search)
+*   [Image search](https://arquivo.pt/image-search)
+*   [Crawling](https://arquivo.pt/crawling)
+*   [Access](https://arquivo.pt/access)
 *   [Training courses](https://arquivo.pt/training)
 *   [Catalog](https://arquivo.pt/catalog)
-*   [Contact](https://sobre.arquivo.pt/en/contact/)
+*   [Site map](https://arquivo.pt/sitemap)
