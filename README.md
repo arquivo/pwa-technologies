@@ -1,4 +1,4 @@
-<a href="https://arquivo.pt/?l=en"><img src="docs/images/arquivo-logo.svg" alt="Arquivo.pt" height="40"></a>
+<a href="https://arquivo.pt/?l=en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/arquivo-logo-white.svg"><img src="docs/images/arquivo-logo-black.svg" alt="Arquivo.pt" height="48"></picture></a>
 
 # Arquivo.pt web archive: open source and API
 
